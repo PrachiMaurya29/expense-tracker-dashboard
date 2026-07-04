@@ -1,0 +1,22 @@
+/* components/Navbar.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.navbar-title {
+  font-size: 22px;
+  color: #1e293b;
+}
+
+.navbar-user {
+  font-size: 15px;
+  color: #475569;
+  font-weight: 500;
+}

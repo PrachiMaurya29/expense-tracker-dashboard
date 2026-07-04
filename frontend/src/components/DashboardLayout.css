@@ -1,0 +1,31 @@
+/* components/DashboardLayout.css */
+
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+}
+
+.layout-main {
+  flex: 1;
+  margin-left: 220px;
+}
+
+.layout-content {
+  padding: 0 30px 30px 30px;
+}
+
+/* Responsive: remove sidebar margin since sidebar becomes a top bar */
+@media (max-width: 768px) {
+  .layout-container {
+    flex-direction: column;
+  }
+
+  .layout-main {
+    margin-left: 0;
+  }
+
+  .layout-content {
+    padding: 0 15px 20px 15px;
+  }
+}
