@@ -1,4 +1,4 @@
-# 💰 Expense Tracker Dashboard (MERN Stack)
+# Expense Tracker Dashboard (MERN Stack)
 
 A simple, beginner-friendly full-stack Expense Tracker built with **MongoDB, Express.js, React.js (Vite), and Node.js**.
 
@@ -6,7 +6,7 @@ This project was built to be easy to read and understand — no Redux, no TypeSc
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 expense-tracker/
@@ -47,7 +47,7 @@ expense-tracker/
 
 ---
 
-## ✨ Features
+## Features
 
 - **Authentication**: Register, Login, Logout, JWT tokens, bcrypt password hashing
 - **Dashboard**: Total Income, Total Expense, Current Balance, Transaction Count
@@ -64,7 +64,7 @@ expense-tracker/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer      | Technology                          |
 |------------|--------------------------------------|
@@ -75,7 +75,7 @@ expense-tracker/
 
 ---
 
-## ⚙️ Prerequisites
+## Prerequisites
 
 Before you start, install these on your computer:
 
@@ -92,7 +92,7 @@ npm -v
 
 ---
 
-## 🗄️ MongoDB Setup
+## MongoDB Setup
 
 ### Option A: Local MongoDB
 1. Install MongoDB Community Server and start the MongoDB service.
@@ -114,7 +114,7 @@ npm -v
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 
 Inside the `backend/` folder, create a file named `.env` (copy from `.env.example`):
 
@@ -132,7 +132,7 @@ PORT=5000
 
 ---
 
-## 🚀 How to Run the Backend
+## How to Run the Backend
 
 ```bash
 cd backend
@@ -144,8 +144,8 @@ npm run dev
 - `npm run dev` starts the server with **nodemon** (auto-restarts on file changes)
 - You should see:
   ```
-  ✅ MongoDB connected successfully
-  🚀 Server running on http://localhost:5000
+  MongoDB connected successfully
+  Server running on http://localhost:5000
   ```
 
 If you don't have nodemon and prefer a normal start:
@@ -155,7 +155,7 @@ npm start
 
 ---
 
-## 💻 How to Run the Frontend
+## How to Run the Frontend
 
 Open a **new terminal window** (keep the backend running in the first one):
 
@@ -173,7 +173,7 @@ npm run dev
 
 ---
 
-## 🧭 Using the App
+## Using the App
 
 1. Go to `http://localhost:3000/register` and create an account.
 2. You'll be automatically logged in and redirected to the Dashboard.
@@ -217,7 +217,7 @@ npm run dev
 
 ---
 
-## 🐛 Common Errors & Fixes
+## Common Errors & Fixes
 
 | Problem | Likely Cause | Fix |
 |---|---|---|
@@ -231,7 +231,7 @@ npm run dev
 
 ---
 
-## 📦 Package Summary
+## Package Summary
 
 **Backend dependencies**: express, mongoose, bcryptjs, jsonwebtoken, cors, dotenv, nodemon (dev)
 
@@ -239,12 +239,10 @@ npm run dev
 
 ---
 
-## 📝 Notes for Beginners
+## Notes for Beginners
 
 - Every file in this project has comments explaining what it does.
 - The backend follows the **MVC pattern**: Models (schema) → Controllers (logic) → Routes (URLs).
 - The frontend keeps things simple with **React Context** instead of Redux for login state.
 - Passwords are never stored in plain text — they're hashed using `bcryptjs`.
 - JWT tokens are stored in `localStorage` and attached automatically to every API request via an Axios interceptor.
-
-Happy coding! 🚀
